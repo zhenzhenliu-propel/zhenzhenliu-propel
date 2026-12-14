@@ -1,7 +1,4 @@
 <div align="center">
-
-<img src="https://avatars.githubusercontent.com/u/318153201?v=4" width="110" style="border-radius:50%" alt="avatar" />
-
 # Zhenzhen Liu
 
 **AI Training Consultant** · Propel Ventures
