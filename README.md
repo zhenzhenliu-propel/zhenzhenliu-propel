@@ -20,7 +20,11 @@
 
 <sub>▶ <a href="https://zhenzhenliu-propel.github.io/zhenzhenliu-propel/motion/">Open the live version</a></sub>
 
+<<<<<<< Updated upstream
 <sub><sub>Vibe-coded with Claude Code · <a href="https://threejs.org/">Three.js</a> · <a href="https://gsap.com/">GSAP</a> · <a href="https://lenis.darkroom.engineering/">Lenis</a> </sub></sub>
+=======
+<sub><sub>Vibe-coded with Claude Code (Claude Opus 5.5 and Claude Sonnet 5.5) · <a href="https://threejs.org/">Three.js</a> · <a href="https://gsap.com/">GSAP</a> · <a href="https://lenis.darkroom.engineering/">Lenis</a> · Inspired by <a href="https://landonorris.com/">landonorris.com</a></sub></sub>
+>>>>>>> Stashed changes
 
 </div>
 
