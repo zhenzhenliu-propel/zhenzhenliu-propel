@@ -1,5 +1,4 @@
 <div align="center">
-# Zhenzhen Liu
 
 **AI Training Consultant** · Propel Ventures
 
